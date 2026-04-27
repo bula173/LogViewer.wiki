@@ -12,6 +12,7 @@ A modern, cross-platform log viewer built with Qt 6 and C++20, featuring AI-assi
 
 | Resource | Link |
 |----------|------|
+| **Requirements specification** | [REQUIREMENTS](https://github.com/bula173/LogViewer/blob/main/docs/REQUIREMENTS.md) |
 | Build instructions | [BUILD_GUIDE](https://github.com/bula173/LogViewer/blob/main/docs/BUILD_GUIDE.md) |
 | Architecture overview | [ARCHITECTURE](https://github.com/bula173/LogViewer/blob/main/docs/ARCHITECTURE.md) |
 | Plugin system | [PLUGIN_SYSTEM](https://github.com/bula173/LogViewer/blob/main/docs/PLUGIN_SYSTEM.md) |
